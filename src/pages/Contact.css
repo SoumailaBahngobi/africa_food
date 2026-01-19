@@ -1,0 +1,15 @@
+.contact-page {
+  padding: var(--spacing-xxl) 0;
+  min-height: 60vh;
+}
+
+.contact-page h1 {
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.contact-page p {
+  color: var(--text-secondary);
+  font-size: var(--font-size-lg);
+  line-height: 1.8;
+}
